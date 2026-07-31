@@ -1,0 +1,12 @@
+{
+  "SERVICE_NAME": "teste-0-3-46",
+  "NAMESPACE": "teste-0-3-46",
+  "IMAGE": "ghcr.io/oondemand/teste-0-3-46-backend",
+  "IMAGE_TAG": "latest",
+  "HOST": "teste-0-3-46.oondemand.com",
+  "CENTRAL_ATIVACAO_URL": "https://central-ativacao.example.com",
+  "APP_CODE": "teste-0-3-46",
+  "REPLICAS": "1",
+  "HPA_MIN": "1",
+  "HPA_MAX": "3"
+}
